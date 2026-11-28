@@ -1327,6 +1327,10 @@ public class Settings extends SettingsActivity {
         /* empty */
     }
 
+    public static class FlashNotificationCustomizationActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class NotificationBundlesActivity extends SettingsActivity {
         /* empty */
     }

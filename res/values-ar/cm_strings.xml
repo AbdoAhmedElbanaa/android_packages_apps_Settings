@@ -55,4 +55,207 @@
     <string name="touchscreen_hovering_summary">يسمح لك بالمرور فوق الشاشة مثل الماوس في مستعرضات الويب، أو سطح المكتب عن بُعد، إلخ</string>
     <string name="wake_when_plugged_or_unplugged_title">الإيقاظ عند التوصيل</string>
     <string name="wake_when_plugged_or_unplugged_summary">تشغيل الشاشة عند الاتصال أو قطع الاتصال بمصدر الطاقة</string>
+
+    <!-- Battery Info: Core & live hardware telemetry (Arabic) -->
+    <string name="battery_technology">تقنية البطارية</string>
+    <string name="battery_health">صحة البطارية</string>
+    <string name="battery_health_good">جيدة</string>
+    <string name="battery_health_warm">دافئة</string>
+    <string name="battery_health_cool">باردة قليلاً</string>
+    <string name="battery_health_overheat">سخونة زائدة</string>
+    <string name="battery_health_dead">تالفة</string>
+    <string name="battery_health_over_voltage">جهد زائد</string>
+    <string name="battery_health_unspecified_failure">عطل غير محدد</string>
+    <string name="battery_health_cold">باردة</string>
+    <string name="battery_health_unknown">غير معروف</string>
+    <string name="battery_health_normal">طبيعية</string>
+    <string name="battery_health_needs_replacement">تحتاج إلى استبدال</string>
+    <string name="battery_health_with_soh_summary">%1$s (%2$d%%)</string>
+
+    <string name="battery_temperature">حرارة البطارية</string>
+    <string name="battery_temperature_cold">باردة</string>
+    <string name="battery_temperature_warm">دافئة</string>
+    <string name="battery_temperature_hot">ساخنة</string>
+    <string name="battery_temperature_normal">حرارة طبيعية</string>
+    <string name="battery_temperature_summary">%1$s (%2$s)</string>
+
+    <string name="battery_voltage">الجهد الكهربائي</string>
+    <string name="battery_voltage_over">جهد مرتفع</string>
+    <string name="battery_voltage_under">جهد منخفض</string>
+    <string name="battery_voltage_normal">جهد طبيعي</string>
+    <string name="battery_voltage_summary">%1$s (%2$s)</string>
+
+    <string name="battery_design_capacity">السعة التصميمية</string>
+    <string name="battery_design_capacity_summary">%1$d مللي أمبير/ساعة</string>
+    <string name="battery_maximum_capacity">السعة القصوى الفعلية</string>
+    <string name="battery_maximum_capacity_summary">%1$d مللي أمبير/ساعة (%2$d%%)</string>
+
+    <string name="battery_info_category_live">الطاقة والحالة الحية</string>
+    <string name="battery_info_category_charging">الشاحن وطاقة الدخل</string>
+    <string name="battery_info_category_health">صحة البطارية والسعة</string>
+    <string name="battery_info_category_hardware">مواصفات العتاد</string>
+
+    <string name="battery_info_status_title">الحالة</string>
+    <string name="battery_info_status_bypass">تجاوز الشحن (Bypass)</string>
+    <string name="battery_info_status_charging_live">جاري الشحن</string>
+    <string name="battery_info_status_discharging_live">قيد التفريغ</string>
+    <string name="battery_info_status_full_live">ممتلئة</string>
+    <string name="battery_info_status_not_charging_live">لا يشحن</string>
+
+    <string name="battery_info_level_title">مستوى الشحن والعداد الحي</string>
+    <string name="battery_info_level_with_charge_summary">%1$d%% (%2$,d مللي أمبير/ساعة)</string>
+    <string name="battery_info_level_with_raw_and_charge_summary">%1$d%% (%2$s خام • %3$,d مللي أمبير/ساعة)</string>
+    <string name="battery_info_level_with_raw_summary">%1$d%% (%2$s خام)</string>
+    <string name="battery_info_level_only_summary">%1$d%%</string>
+    <string name="battery_voltage_with_avg_summary">%1$s (%2$s • المتوسط %3$s)</string>
+    <string name="battery_info_voltage_vph_title">جهد خط طاقة النظام (VPH_PWR)</string>
+    <string name="battery_info_vph_bypass_summary">%1$s (تغذية مباشرة من الشاحن)</string>
+    <string name="battery_info_system_load_title">استهلاك النظام المباشر</string>
+    <string name="battery_info_system_load_bypass_summary">%1$s (تغذية مباشرة بتجاوز الشحن)</string>
+    <string name="battery_info_system_load_charging_summary">%1$s (النظام وكفاءة التحويل)</string>
+    <string name="battery_info_time_remaining_title">تقدير مقياس الوقود (BMS)</string>
+    <string name="battery_info_eta_full_summary">الاكتمال خلال %1$s</string>
+    <string name="battery_info_eta_empty_summary">المتبقي %1$s</string>
+    <string name="battery_info_duration_days_hours">%1$d يوم %2$d ساعة</string>
+    <string name="battery_info_duration_hours_minutes">%1$d ساعة %2$d دقيقة</string>
+    <string name="battery_info_duration_minutes">%1$d دقيقة</string>
+
+    <string name="battery_info_current_now_title">التيار اللحظي</string>
+    <string name="battery_info_current_avg_title">متوسط التيار</string>
+    <string name="battery_info_power_now_title">القدرة الحية</string>
+    <string name="battery_info_flow_summary">%1$s (%2$s)</string>
+    <string name="battery_info_flow_charging">شحن</string>
+    <string name="battery_info_flow_discharging">تفريغ</string>
+    <string name="battery_info_flow_bypass">تجاوز الشحن</string>
+
+    <string name="battery_info_power_source_title">مصدر الطاقة والبروتوكول</string>
+    <string name="battery_info_power_source_disconnected">غير متصل (على البطارية)</string>
+    <string name="battery_info_power_source_connected">متصل</string>
+
+    <string name="battery_info_charge_type_title">مرحلة الشحن</string>
+    <string name="battery_info_charge_type_bypass">تجاوز الشحن (طاقة مباشرة)</string>
+    <string name="battery_info_charge_type_fast">سريع</string>
+    <string name="battery_info_charge_type_taper">تباطؤ تدريجي (Taper)</string>
+    <string name="battery_info_charge_type_trickle">بطيء (Trickle)</string>
+    <string name="battery_info_charge_type_none">لا يوجد</string>
+
+    <string name="battery_info_bypass_status_title">تجاوز الشحن (Bypass)</string>
+    <string name="battery_info_bypass_unsupported">غير مدعوم من الكيرنل</string>
+    <string name="battery_info_bypass_active">نشط (التغذية مباشرة من الشاحن)</string>
+    <string name="battery_info_bypass_inactive">مدعوم (غير نشط)</string>
+
+    <string name="battery_info_usb_voltage_title">جهد الشاحن (VBUS)</string>
+    <string name="battery_info_usb_current_title">تيار الشاحن (USBIN)</string>
+    <string name="battery_info_usb_current_with_max_summary">%1$,d مللي أمبير (الحد %2$,d مللي أمبير)</string>
+    <string name="battery_info_usb_current_max_only_summary">الحد %1$,d مللي أمبير</string>
+    <string name="battery_info_usb_power_title">قدرة الشاحن</string>
+    <string name="battery_info_charge_current_limit_title">حد تيار الشحن (FCC)</string>
+    <string name="battery_info_charge_limit_effective_max_summary">%1$,d / %2$,d مللي أمبير</string>
+    <string name="battery_info_charger_temp_title">حرارة شريحة الشحن</string>
+
+    <string name="battery_info_resistance_title">المقاومة الداخلية (ESR)</string>
+    <string name="battery_info_resistance_with_nominal_summary">%1$d mΩ (الاسمية %2$d mΩ)</string>
+    <string name="battery_info_voltage_ocv_title">جهد الدائرة المفتوحة (OCV)</string>
+    <string name="battery_info_pd_contract_title">تفاوض الشحن السريع (USB-PD)</string>
+    <string name="battery_info_pd_max_watts_suffix"> (حتى %1$s)</string>
+    <string name="battery_info_typec_port_title">منفذ USB Type-C</string>
+    <string name="battery_info_typec_unattached">غير موصول</string>
+    <string name="battery_info_moisture_detected">تم رصد رطوبة</string>
+    <string name="battery_info_moisture_dry">جاف وآمن</string>
+    <string name="battery_info_thermal_state_title">التهدئة الحرارية وصحة الشريحة</string>
+    <string name="battery_info_thermal_level_none">المستوى %1$d/%2$d (بدون تهدئة)</string>
+    <string name="battery_info_thermal_level_throttled">المستوى %1$d/%2$d (محدود حرارياً)</string>
+    <string name="battery_info_thermal_level_simple">المستوى %1$d</string>
+    <string name="battery_info_die_health_part">الشريحة: %1$s</string>
+    <string name="battery_info_skin_health_part">الهيكل: %1$s</string>
+    <string name="battery_info_charging_protection_title">حمايات الشحن النشطة</string>
+    <string name="battery_info_protection_jeita_on">JEITA: نشط</string>
+    <string name="battery_info_protection_jeita_off">JEITA: متوقف</string>
+    <string name="battery_info_protection_step_on">الشحن المتدرج: نشط</string>
+    <string name="battery_info_protection_step_off">الشحن المتدرج: متوقف</string>
+    <string name="battery_info_protection_ffc_on">الشحن السريع: نشط</string>
+    <string name="battery_info_protection_ffc_off">الشحن السريع: متوقف</string>
+    <string name="battery_info_protection_term_current">تيار الإنهاء: %1$d مللي أمبير</string>
+    <string name="battery_info_authenticity_title">التحقق من البطارية وعمرها</string>
+    <string name="battery_info_authentic_verified">أصلية وموثّقة</string>
+    <string name="battery_info_authentic_unverified">غير موثّقة</string>
+    <string name="battery_info_age_level_part">مستوى العمر %1$d</string>
+    <string name="battery_info_model_title">موديل وملف البطارية</string>
+    <string name="battery_info_voltage_range_title">نطاق الجهد التشغيلي</string>
+    <string name="battery_info_live_footer">تتحدث قراءات العتاد الحية كل ثانية مباشرة من تعريفات البطارية ومقياس الوقود. يعكس عدد الدورات إجمالي دورات الشحن الكاملة.</string>
+
+    <!-- Manual Bypass Charging switch in Battery Settings -->
+    <string name="bypass_charging_title">تجاوز الشحن (Bypass Charging)</string>
+    <string name="bypass_charging_summary">تشغيل الجهاز مباشرة من الشاحن دون شحن البطارية لتقليل الحرارة والحفاظ على عمرها</string>
+    <string name="bypass_charging_summary_active">نشط — يتم تشغيل الجهاز مباشرة من الشاحن دون شحن البطارية</string>
+    <string name="bypass_charging_summary_active_external">نشط عبر التحكم بالشحن أو وضع الألعاب — التغذية مباشرة من الشاحن</string>
+    <string name="bypass_charging_summary_enabled_unplugged">مُفعّل — سيتم تشغيل الجهاز مباشرة من الشاحن عند توصيله</string>
+    <string name="battery_header_bypass_charging_active">تجاوز الشحن نشط — التغذية مباشرة من الشاحن</string>
+    <string name="battery_header_bypass_charging_summary">%1$s — تجاوز الشحن نشط</string>
+    <string name="keywords_bypass_charging">تجاوز الشحن, bypass charging, طاقة مباشرة, البطارية, الشاحن</string>
+
+    <!-- Flash Notification Customization -->
+    <string name="flash_notification_customization_title">تخصيص إشعارات الوميض</string>
+    <string name="flash_notification_customization_keywords">تخصيص إشعارات الوميض, فلاش, عدد الومضات, سرعة الوميض, تردد الوميض, مدة تشغيل الفلاش, مدة إيقاف الفلاش, قوة الفلاش, سرعة وميض المكالمات والمنبه</string>
+    <string name="flash_notification_customization_intro">خصّص سلوك وميض الكاميرا والشاشة بدقة للإشعارات والمكالمات الواردة والمنبّهات. جميع الإعدادات تدعم القيم المخصصة.</string>
+    <string name="flash_notification_customization_summary_format">%1$s • %2$s • %3$d%%</string>
+    <string name="flash_notification_customization_category_pattern">نمط وميض الإشعارات</string>
+    <string name="flash_notification_customization_category_strength">قوة الفلاش</string>
+    <string name="flash_notification_customization_category_calls_alarms">المكالمات والمنبّهات</string>
+    <string name="flash_notification_customization_category_actions">المعاينة والقيم المخصصة</string>
+
+    <string name="flash_notification_pulse_count_title">عدد ومضات الفلاش</string>
+    <string name="flash_notification_pulse_count_single">ومضة واحدة لكل إشعار</string>
+    <string name="flash_notification_pulse_count_multiple">%1$d ومضات لكل إشعار</string>
+    <string name="flash_notification_pulse_count_short_single">ومضة واحدة</string>
+    <string name="flash_notification_pulse_count_short_multiple">%1$d ومضات</string>
+    <string name="flash_notification_pulse_count_label">%1$d</string>
+
+    <string name="flash_notification_speed_title">سرعة الوميض</string>
+    <string name="flash_notification_speed_very_slow">بطيء جدًا</string>
+    <string name="flash_notification_speed_slow">بطيء</string>
+    <string name="flash_notification_speed_normal">عادي</string>
+    <string name="flash_notification_speed_fast">سريع</string>
+    <string name="flash_notification_speed_very_fast">سريع جدًا</string>
+    <string name="flash_notification_speed_custom">مخصص</string>
+    <string name="flash_notification_speed_summary_format">%1$s (%2$d مللي ثانية تشغيل / %3$d مللي ثانية إيقاف)</string>
+
+    <string name="flash_notification_frequency_title">تردد الوميض (ومضة/ثانية)</string>
+    <string name="flash_notification_frequency_summary">%1$.2f ومضة/ثانية</string>
+    <string name="flash_notification_frequency_label">%1$.2f/ث</string>
+
+    <string name="flash_notification_on_duration_title">مدة تشغيل الفلاش (مللي ثانية)</string>
+    <string name="flash_notification_off_duration_title">مدة إيقاف الفلاش (مللي ثانية)</string>
+    <string name="flash_notification_duration_ms_value">%1$d مللي ثانية</string>
+
+    <string name="flash_notification_torch_strength_title">قوة إضاءة الفلاش</string>
+    <string name="flash_notification_torch_strength_label">%1$d%%</string>
+    <string name="flash_notification_torch_strength_summary_level">%1$d%% (المستوى العتادي %2$d من %3$d)</string>
+    <string name="flash_notification_torch_strength_summary_fixed">%1$d%% • سطوع قياسي حسب عتاد هذا الجهاز</string>
+    <string name="flash_notification_torch_strength_summary_no_torch">%1$d%% • فلاش الكاميرا غير متوفر على هذا الجهاز</string>
+
+    <string name="flash_notification_call_alarm_speed_title">سرعة وميض المكالمات والمنبّهات</string>
+    <string name="flash_notification_call_alarm_speed_label">%1$.2f×</string>
+    <string name="flash_notification_call_alarm_speed_summary">%1$.2f× • %2$s (%3$d مللي ثانية تشغيل / %4$d مللي ثانية إيقاف)</string>
+    <string name="flash_notification_call_alarm_speed_rapid">فائق السرعة</string>
+
+    <string name="flash_notification_preview_notification_title">معاينة وميض الإشعارات</string>
+    <string name="flash_notification_preview_call_alarm_title">معاينة وميض المكالمات والمنبّهات</string>
+    <string name="flash_notification_custom_values_title">إدخال قيم مخصصة دقيقة</string>
+    <string name="flash_notification_custom_values_summary">اكتب أرقامًا مخصصة دقيقة لعدد الومضات والتردد والمدد وقوة الفلاش وسرعة المكالمات والمنبّهات</string>
+    <string name="flash_notification_custom_values_dialog_title">قيم الوميض المخصصة</string>
+    <string name="flash_notification_custom_values_pulse_hint">عدد ومضات الفلاش (1–20)</string>
+    <string name="flash_notification_custom_values_freq_hint">تردد الوميض (0.25–10.00 ومضة/ثانية)</string>
+    <string name="flash_notification_custom_values_on_hint">مدة التشغيل (50–2000 مللي ثانية)</string>
+    <string name="flash_notification_custom_values_off_hint">مدة الإيقاف (50–2000 مللي ثانية)</string>
+    <string name="flash_notification_custom_values_strength_hint">قوة الفلاش (1–100%)</string>
+    <string name="flash_notification_custom_values_call_alarm_hint">سرعة المكالمات والمنبّهات (25–500%)</string>
+    <string name="flash_notification_custom_values_apply">تطبيق</string>
+    <string name="flash_notification_custom_values_applied">تم تطبيق قيم الوميض المخصصة</string>
+    <string name="flash_notification_reset_title">إعادة الضبط للافتراضي</string>
+    <string name="flash_notification_reset_summary">استعادة الإعدادات الافتراضية لعدد الومضات والسرعة والمدد والقوة</string>
+    <string name="flash_notification_reset_done">تمت إعادة ضبط تخصيص إشعارات الوميض للافتراضي</string>
+    <string name="flash_notification_customization_footer">تُطبَّق التغييرات فورًا على الإشعارات والمكالمات والمنبّهات. تستخدم قوة الفلاش التحكم متعدد المستويات على الأجهزة الداعمة وتعمل تلقائيًا بالسطوع القياسي على الأجهزة ذات المستوى الثابت. يُرجى الحذر عند استخدام السرعات العالية لمن يعانون حساسية الضوء.</string>
+    <string name="flash_notification_slider_decrease_desc">تقليل القيمة</string>
+    <string name="flash_notification_slider_increase_desc">زيادة القيمة</string>
 </resources>
